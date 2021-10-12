@@ -20,7 +20,6 @@ yarn.lock
 *.sublime-workspace
 
 # IDE - VSCode
-.vscode/*
 # !.vscode/settings.json
 # !.vscode/tasks.json
 # !.vscode/launch.json
@@ -51,3 +50,4 @@ Thumbs.db
 
 # debug
 debug.log
+config.bat
